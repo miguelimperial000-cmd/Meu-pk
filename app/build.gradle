@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+android {
+    namespace 'com.meu.pk'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.meu.pk'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    externalNativeBuild {
+        cmake { path 'src/main/cpp/CMakeLists.txt' }
+    }
+}
